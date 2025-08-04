@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shop</title>
+<!--bootstrap cdn -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+rel="stylesheet">
+    <!--font cdn-->
+    <link 
+      rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> 
+      <!-- style css-->
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- start header-->
+  <header class="header">
+    <div class="topbar">
+      <div class="container">
+        <div class="offer-baner">
+          <p><a href=""> ورود   </a></p>
+          <p>/</p>
+          <p><a href="">   ثبت نام</a></p>
+          <p>/</p>
+          <p><a href="">حساب من</a></p>
+        </div>
+        <div class="top-social">
+          <ul>
+            <li><a href=""><i class="fa-solid fa-cart-shopping"></i>   </a></li>
+            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="menu-sec py-3">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html"><img src="2.JPG" alt=""></a>
+        </div>
+        <div class="desk-menu">
+          <ul class="flex-menus">
+            <li><a href="index.html">خانه</a></li>
+            <li><a href="new.html">تازه ها</a></li>
+            <li><a href="buy.html">فروشگاه</a></li>
+            <li><a href="#trend">ترند ها</a></li>
+            <li><a href="call.html">تماس با ما</a></li>
+          </ul>
+        </div>
+        <div class="toggle-menu">
+          <a 
+          class="btn toggle-icon" 
+          type="button" 
+          data-bs-toggle="offcanvas" 
+          data-bs-target="#offcanvasRight" 
+          aria-controls="offcanvasRight">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="offcanvas offcanvas-end" 
+  tabindex="-1" 
+  id="offcanvasRight" 
+  aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">   
+      <button 
+      type="button" 
+      class="btn-close" 
+      data-bs-dismiss="offcanvas" 
+      aria-label="Close"></button>
+      <h5 class="offcanvas-title" id="offcanvasRightLabel">منو ها</h5>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="list-menus">
+        <li><a href="index.html">خانه</a></li>
+        <li><a href="new.html">تازه ها</a></li>
+        <li><a href="buy.html">فروشگاه</a></li>
+        <li><a href="#trend">ترند ها</a></li>
+        <li><a href="call.html">تماس با ما</a></li>
+      </ul>
+    </div>
+  </div>
+  <!--start banner-->
+  <section class="banner-sec">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5">
+          <div class="banner-text">
+            <span>فروش ویژه این هفته برگزار میشود</span>
+            <h3>
+              تا پنجاه درصد تخفیف
+              <br>
+              برای اولین خرید
+            </h3>
+            <p>
+              خرید خوبی را برای شما ارزومندیم
+            </p>
+            <div class="nav-btn mt-4">
+              <a href="">همین حالا خرید کنید</a>
+            </div>
+          </div>
+          
+        
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--featured-->
+  <section class="featured-sec py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="featured-flex">
+            <i class="fa-solid fa-shield"></i>
+            <div>پرداخت امن</div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="featured-flex">
+          <i class="fa-solid fa-headphones"></i>
+            <div> پشتیبانی 24/7</div>
+        </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="featured-flex">
+          <i class="fa-solid fa-rotate-left"></i>
+            <div> 30 روز برگشت </div>
+        </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="featured-flex">
+          <i class="fa-solid fa-truck-fast"></i>
+            <div> ارسال رایگان </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!--deal-->
+<section class="deal-sec bg-color py-5">
+  <div class="container">
+    <div class="d-flex justify-content-center">
+      <div class="pe-5 text-end">
+        <h3 class="title">  محصولات </h3>
+        <p>بهترین قیمت با بهترین قیمت را با ما تجربه کنید</p>
+      </div>
+    </div>
+    <div class="row mt-5">
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="product-box">
+          <div class="pr-img">
+            <div class="img">
+              <img src="2.JPG" alt="">
+            </div>
+            <div class="tags">
+              <div class="nav-btn">
+                <a href="">افزودن به سبد خرید</a>
+              </div>
+              <ul class="share-pr">
+                <li>
+                  <a href=""><i class="fa-solid fa-heart"></i></a>
+                </li>
+                <li>
+                  <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                </li>
+                <li>
+                  <a href=""><i class="fa-solid fa-eye"></i></a>
+                </li>
+                  
+
+              </ul>
+            </div>   
+            </div>
+            <div class="pr-text">
+              <div class="price">850.000 تومان</div>
+             <a href="katoni.html"> <p>کتونی</p></a>
+              <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="product-box">
+            <div class="pr-img">
+              <div class="img">
+                <img src="7.JPG" alt="">
+              </div>
+              <div class="tags">
+                <div class="nav-btn">
+                  <a href="">افزودن به سبد خرید</a>
+                </div>
+                <ul class="share-pr">
+                  <li>
+                    <a href=""><i class="fa-solid fa-heart"></i></a>
+                  </li>
+                  <li>
+                    <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                  </li>
+                  <li>
+                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                  </li>
+                </ul>
+              </div> 
+              </div>
+              <div class="pr-text">
+                <div class="price">1.050.000 تومان</div>
+               <a href="boot.html"><p>نیم بوت مردانه</p></a> 
+                <div class="rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="product-box">
+              <div class="pr-img">
+                <div class="img">
+                  <img src="8.JPG" alt="">
+                </div>
+                <div class="tags">
+                  <div class="nav-btn">
+                    <a href="">افزودن به سبد خرید</a>
+                  </div>
+                  <ul class="share-pr">
+                    <li>
+                      <a href=""><i class="fa-solid fa-heart"></i></a>
+                    </li>
+                    <li>
+                      <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                    </li>
+                    <li>
+                      <a href=""><i class="fa-solid fa-eye"></i></a>
+                    </li>
+                      
+    
+                  </ul>
+                </div>
+    
+                
+                  
+                </div>
+    
+    
+                <div class="pr-text">
+                  <div class="price">1.570.000 تومان</div>
+                <a href="bootf.html"> <p>نیم بوت زنانه</p></a> 
+                  <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+    
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6">
+              <div class="product-box">
+                <div class="pr-img">
+                  <div class="img">
+                    <img src="1.JPG" alt="">
+                  </div>
+      
+      
+                  <div class="tags">
+                    <div class="nav-btn">
+                      <a href="">افزودن به سبد خرید</a>
+                    </div>
+                    <ul class="share-pr">
+                      <li>
+                        <a href=""><i class="fa-solid fa-heart"></i></a>
+                      </li>
+                      <li>
+                        <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                      </li>
+                      <li>
+                        <a href=""><i class="fa-solid fa-eye"></i></a>
+                      </li>
+                        
+      
+                    </ul>
+                  </div>
+      
+                  
+                    
+                  </div>
+      
+      
+                  <div class="pr-text">
+                    <div class="price">450.000 تومان</div>
+                  <a href="tedi.html">  <p>تدی</p> </a>
+                    <div class="rating">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+      
+                    </div>
+                  </div>
+      
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="product-box">
+                  <div class="pr-img">
+                    <div class="img">
+                      <img src="5.JPG" alt="">
+                    </div>
+                    <div class="tags">
+                      <div class="nav-btn">
+                        <a href="">افزودن به سبد خرید</a>
+                      </div>
+                      <ul class="share-pr">
+                        <li>
+                          <a href=""><i class="fa-solid fa-heart"></i></a>
+                        </li>
+                        <li>
+                          <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                        </li>
+                        <li>
+                          <a href=""><i class="fa-solid fa-eye"></i></a>
+                        </li>
+                          
+        
+                      </ul>
+                    </div>
+        
+                    
+                      
+                    </div>
+        
+        
+                    <div class="pr-text">
+                      <div class="price">950.000 تومان</div>
+                     <a href="nbalanc.html"> <p>نیوبالانس</p></a>
+                      <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                  <div class="product-box">
+                    <div class="pr-img">
+                      <div class="img">
+                        <img src="6.JPG" alt="">
+                      </div>
+                      <div class="tags">
+                        <div class="nav-btn">
+                          <a href="">افزودن به سبد خرید</a>
+                        </div>
+                        <ul class="share-pr">
+                          <li>
+                            <a href=""><i class="fa-solid fa-heart"></i></a>
+                          </li>
+                          <li>
+                            <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                          </li>
+                          <li>
+                            <a href=""><i class="fa-solid fa-eye"></i></a>
+                          </li>
+                        </ul>
+                      </div>
+                      </div>
+          
+          
+                      <div class="pr-text">
+                        <div class="price">600.000 تومان</div>
+                      <a href="alstar.html"><p>ال استار</p></a>  
+                        <div class="rating">
+                          <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-box">
+                      <div class="pr-img">
+                        <div class="img">
+                          <img src="3.JPG" alt="">
+                        </div>
+            
+            
+                        <div class="tags">
+                          <div class="nav-btn">
+                            <a href="">افزودن به سبد خرید</a>
+                          </div>
+                          <ul class="share-pr">
+                            <li>
+                              <a href=""><i class="fa-solid fa-heart"></i></a>
+                            </li>
+                            <li>
+                              <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                            </li>
+                            <li>
+                              <a href=""><i class="fa-solid fa-eye"></i></a>
+                            </li>
+                              
+            
+                          </ul>
+                        </div>
+            
+                        
+                          
+                        </div>
+            
+            
+                        <div class="pr-text">
+                          <div class="price">850.000 تومان</div>
+                        <a href="vensm.html"> <p>ونس مردانه</p></a> 
+                          <div class="rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+            
+                          </div>
+                        </div>
+            
+                      </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="product-box">
+                        <div class="pr-img">
+                          <div class="img">
+                            <img src="4.JPG" alt="">
+                          </div>
+                          <div class="tags">
+                            <div class="nav-btn">
+                              <a href="">افزودن به سبد خرید</a>
+                            </div>
+                            <ul class="share-pr">
+                              <li>
+                                <a href=""><i class="fa-solid fa-heart"></i></a>
+                              </li>
+                              <li>
+                                <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                              </li>
+                              <li>
+                                <a href=""><i class="fa-solid fa-eye"></i></a>
+                              </li>
+                            </ul>
+                          </div> 
+                          </div>
+                          <div class="pr-text">
+                            <div class="price">720.000 تومان</div>
+                          <a href="vens.html">  <p>ونس زنانه</p></a>
+                            <div class="rating">
+                              <i class="fa-solid fa-star"></i>
+                              <i class="fa-solid fa-star"></i>
+                              <i class="fa-solid fa-star"></i>
+                              <i class="fa-solid fa-star"></i>
+              
+                            </div>
+                          </div>
+              
+                        </div>
+                      </div>
+                      <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-box">
+                          <div class="pr-img">
+                            <div class="img">
+                              <img src="18.JPG" alt="">
+                            </div>
+                            <div class="tags">
+                              <div class="nav-btn">
+                                <a href="">افزودن به سبد خرید</a>
+                              </div>
+                              <ul class="share-pr">
+                                <li>
+                                  <a href=""><i class="fa-solid fa-heart"></i></a>
+                                </li>
+                                <li>
+                                  <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                                </li>
+                                <li>
+                                  <a href=""><i class="fa-solid fa-eye"></i></a>
+                                </li>
+                              </ul>
+                            </div>   
+                            </div>
+                            <div class="pr-text">
+                              <div class="price">850.000 تومان</div>
+                            <a href="nik.html"> <p>کتونی نایک سفید</p></a> 
+                              <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                          <div class="product-box">
+                            <div class="pr-img">
+                              <div class="img">
+                                <img src="19.JPG" alt="">
+                              </div>
+                              <div class="tags">
+                                <div class="nav-btn">
+                                  <a href="">افزودن به سبد خرید</a>
+                                </div>
+                                <ul class="share-pr">
+                                  <li>
+                                    <a href=""><i class="fa-solid fa-heart"></i></a>
+                                  </li>
+                                  <li>
+                                    <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                                  </li>
+                                  <li>
+                                    <a href=""><i class="fa-solid fa-eye"></i></a>
+                                  </li>
+                                </ul>
+                              </div> 
+                              </div>
+                              <div class="pr-text">
+                                <div class="price">1.350.000 تومان</div>
+                               <a href="adidas.html"><p>کتونی ادیداس</p></a>
+                                <div class="rating">
+                                  <i class="fa-solid fa-star"></i>
+                                  <i class="fa-solid fa-star"></i>
+                                  <i class="fa-solid fa-star"></i>
+                                  <i class="fa-solid fa-star"></i>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="product-box">
+                              <div class="pr-img">
+                                <div class="img">
+                                  <img src="20.JPG" alt="">
+                                </div>
+                    
+                    
+                                <div class="tags">
+                                  <div class="nav-btn">
+                                    <a href="">افزودن به سبد خرید</a>
+                                  </div>
+                                  <ul class="share-pr">
+                                    <li>
+                                      <a href=""><i class="fa-solid fa-heart"></i></a>
+                                    </li>
+                                    <li>
+                                      <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                                    </li>
+                                    <li>
+                                      <a href=""><i class="fa-solid fa-eye"></i></a>
+                                    </li>
+                                      
+                    
+                                  </ul>
+                                </div>
+                    
+                                
+                                  
+                                </div>
+                    
+                    
+                                <div class="pr-text">
+                                  <div class="price">1.360.000 تومان</div>
+                                <a href="taranom.html"><p>مجلسی زنانه طرح ترنم</p></a>  
+                                  <div class="rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                    
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="col-lg-3 col-md-4 col-sm-6">
+                              <div class="product-box">
+                                <div class="pr-img">
+                                  <div class="img">
+                                    <img src="21.JPG" alt="">
+                                  </div>
+                                  <div class="tags">
+                                    <div class="nav-btn">
+                                      <a href="">افزودن به سبد خرید</a>
+                                    </div>
+                                    <ul class="share-pr">
+                                      <li>
+                                        <a href=""><i class="fa-solid fa-heart"></i></a>
+                                      </li>
+                                      <li>
+                                        <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                                      </li>
+                                      <li>
+                                        <a href=""><i class="fa-solid fa-eye"></i></a>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                  </div>
+                                  <div class="pr-text">
+                                    <div class="price">1.450.000 تومان</div>
+                                  <a href="zanane.html"> <p>مجلسی زنانه   </p></a> 
+                                    <div class="rating">
+                                      <i class="fa-solid fa-star"></i>
+                                      <i class="fa-solid fa-star"></i>
+                                      <i class="fa-solid fa-star"></i>
+                                      <i class="fa-solid fa-star"></i>
+                      
+                                    </div>
+                                  </div>
+                      
+                                </div>
+                              </div>
+                              <div class="col-lg-3 col-md-4 col-sm-6">
+                                <div class="product-box">
+                                  <div class="pr-img">
+                                    <div class="img">
+                                      <img src="22.JPG" alt="">
+                                    </div>
+                                    <div class="tags">
+                                      <div class="nav-btn">
+                                        <a href="">افزودن به سبد خرید</a>
+                                      </div>
+                                      <ul class="share-pr">
+                                        <li>
+                                          <a href=""><i class="fa-solid fa-heart"></i></a>
+                                        </li>
+                                        <li>
+                                          <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                                        </li>
+                                        <li>
+                                          <a href=""><i class="fa-solid fa-eye"></i></a>
+                                        </li>
+                                      </ul>
+                                    </div>   
+                                    </div>
+                                    <div class="pr-text">
+                                      <div class="price">350.000 تومان</div>
+                                    <a href="stiker.html"> <p>بچه گونه طرح استیکر</p></a> 
+                                      <div class="rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="col-lg-3 col-md-4 col-sm-6">
+                                  <div class="product-box">
+                                    <div class="pr-img">
+                                      <div class="img">
+                                        <img src="23.JPG" alt="">
+                                      </div>
+                                      <div class="tags">
+                                        <div class="nav-btn">
+                                          <a href="">افزودن به سبد خرید</a>
+                                        </div>
+                                        <ul class="share-pr">
+                                          <li>
+                                            <a href=""><i class="fa-solid fa-heart"></i></a>
+                                          </li>
+                                          <li>
+                                            <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                                          </li>
+                                          <li>
+                                            <a href=""><i class="fa-solid fa-eye"></i></a>
+                                          </li>
+                                        </ul>
+                                      </div>
+                                      </div>
+                          
+                          
+                                      <div class="pr-text">
+                                        <div class="price">600.000 تومان</div>
+                                      <a href="kidsm.html"><p>مجلسی بچه گونه </p></a>  
+                                        <div class="rating">
+                                          <i class="fa-solid fa-star"></i>
+                                          <i class="fa-solid fa-star"></i>
+                                          <i class="fa-solid fa-star"></i>
+                                          <i class="fa-solid fa-star"></i>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="col-lg-3 col-md-4 col-sm-6">
+                                    <div class="product-box">
+                                      <div class="pr-img">
+                                        <div class="img">
+                                          <img src="24.JPG" alt="">
+                                        </div>
+                                        <div class="tags">
+                                          <div class="nav-btn">
+                                            <a href="">افزودن به سبد خرید</a>
+                                          </div>
+                                          <ul class="share-pr">
+                                            <li>
+                                              <a href=""><i class="fa-solid fa-heart"></i></a>
+                                            </li>
+                                            <li>
+                                              <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                                            </li>
+                                            <li>
+                                              <a href=""><i class="fa-solid fa-eye"></i></a>
+                                            </li>
+                                          </ul>
+                                        </div>
+                                        </div>
+                                        <div class="pr-text">
+                                          <div class="price">850.000 تومان</div>
+                                         <a href="mehmoni.html"> <p>بچه گونه مهمونی </p></a>
+                                          <div class="rating">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                            
+                                          </div>
+                                        </div>
+                            
+                                      </div>
+                                    </div>
+                                    <div class="col-lg-3 col-md-4 col-sm-6">
+                                      <div class="product-box">
+                                        <div class="pr-img">
+                                          <div class="img">
+                                            <img src="25.JPG" alt="">
+                                          </div>
+                                          <div class="tags">
+                                            <div class="nav-btn">
+                                              <a href="">افزودن به سبد خرید</a>
+                                            </div>
+                                            <ul class="share-pr">
+                                              <li>
+                                                <a href=""><i class="fa-solid fa-heart"></i></a>
+                                              </li>
+                                              <li>
+                                                <a href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                                              </li>
+                                              <li>
+                                                <a href=""><i class="fa-solid fa-eye"></i></a>
+                                              </li>
+                                            </ul>
+                                          </div> 
+                                          </div>
+                                          <div class="pr-text">
+                                            <div class="price">720.000 تومان</div>
+                                          <a href="katonikid.html"><p>کتونی بچه گونه </p></a>  
+                                            <div class="rating">
+                                              <i class="fa-solid fa-star"></i>
+                                              <i class="fa-solid fa-star"></i>
+                                              <i class="fa-solid fa-star"></i>
+                                              <i class="fa-solid fa-star"></i>
+                              
+                                            </div>
+                                          </div>
+                              
+                                        </div>
+                                      </div>            
+      </div>
+    </div>    
+  </div>
+</section>
+  <!--footer-->
+  <footer class="footer bg-color">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="footer-box">
+            <div class="footer-img mb-3">
+              <img src="16.JPG" alt="">
+            </div>
+            <p>با خیال راحت از این فروشگاه خرید کنید کیفیت حرف اول ماست    </p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="f-title">  
+            <h5>لینک های مفید</h5>
+          </div>
+          <div class="footer-links">
+            <ul>
+              <li><a href="index.html">خانه</a></li>
+              <li><a href="about.html">درباره ما</a></li>
+              <li><a href="buy.html">محصولات</a></li>
+              <li><a href="call.html">راه های ارتباطی</a></li>
+              
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="f-title">  
+            <h5> خدمات مشتریان </h5>
+          </div>
+          <div class="footer-links">
+            <ul>
+              <li><a href="index.html">خانه</a></li>
+              <li><a href="">پرداخت امن </a></li>
+              <li><a href="">پشتیبانی 24/7</a></li>
+              <li><a href=""> ارسال رایگان </a></li>
+              <li><a href=""> 30 روز برگشت </a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="f-title">
+            <h5>جزییات شرکت</h5>
+          </div>
+          <div class="footer-content">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <a href="tel:09186568336">09186568336</a>
+            </div>
+          </div>
+          <div class="footer-content">
+            <i class="fa-solid fa-envelope"></i>
+            <div class="">
+              <a href="mailto">info@damavand.com</a>
+            </div>
+          </div>
+          <div class="footer-content">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <a href="#">کرمانشاه-نوبهار-پلاک 13</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+<section class="copyright">
+  <div class="container">
+    <div class="copyright-box">
+      <p>تمامی حقوق این سایت مختص کفش فروشی دماوند محفوظ است</p>
+      <ul class="social-icons">
+        <li>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </li>
+        <li>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+        </li>
+        <li>
+          <a href="#"> <i class="fab fa-linkedin-in"></i> </a>
+        </li>
+        <li>
+          <a href="#"> <i class="fab fa-facebook-f"></i> </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+  </script>
+</body>
+</html>
